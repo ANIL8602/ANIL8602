@@ -208,15 +208,47 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
 > This section is automatically refreshed by GitHub Actions. It includes all public repositories owned by this account.
 
 <!-- REPOSITORIES:START -->
-_Total public repositories: **9**_
+<p align="center"><strong>All 9 public repositories</strong> · Technology-based project gallery</p>
 
-- [ANIL8602](https://github.com/ANIL8602/ANIL8602)
-- [anil-devops-portfolio](https://github.com/ANIL8602/anil-devops-portfolio)
-- [axion-system-2026](https://github.com/ANIL8602/axion-system-2026)
-- [azure-aws-gcp-devsecops-mlops-batch-18](https://github.com/ANIL8602/azure-aws-gcp-devsecops-mlops-batch-18)
-- [docker-best-practice](https://github.com/ANIL8602/docker-best-practice)
-- [NextOps-dashboard](https://github.com/ANIL8602/NextOps-dashboard)
-- [nextops-ingestion-service](https://github.com/ANIL8602/nextops-ingestion-service)
-- [Nextops-query-service](https://github.com/ANIL8602/Nextops-query-service)
-- [NextOps.Live.Project-Database](https://github.com/ANIL8602/NextOps.Live.Project-Database)
+| Project | Project | Project |
+|:---:|:---:|:---:|
+| <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/ANIL8602"><img src="https://skillicons.dev/icons?i=github,azure,terraform,linux&perline=5" height="62" alt="ANIL8602 technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/ANIL8602">ANIL8602</a></strong><br/>
+<sub>DevOps profile, cloud automation and CI/CD projects.</sub>
+</td> | <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/anil-devops-portfolio"><img src="https://skillicons.dev/icons?i=html,css,js,react,azure&perline=5" height="62" alt="anil-devops-portfolio technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/anil-devops-portfolio">anil-devops-portfolio</a></strong><br/>
+<sub>Personal portfolio showcasing cloud and DevOps work.</sub>
+</td> | <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/axion-system-2026"><img src="https://skillicons.dev/icons?i=azure,terraform,linux&perline=5" height="62" alt="axion-system-2026 technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/axion-system-2026">axion-system-2026</a></strong><br/>
+<sub>Azure infrastructure and Terraform-based system.</sub>
+</td> |
+| <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/azure-aws-gcp-devsecops-mlops-batch-18"><img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes&perline=5" height="62" alt="azure-aws-gcp-devsecops-mlops-batch-18 technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/azure-aws-gcp-devsecops-mlops-batch-18">azure-aws-gcp-devsecops-mlops-batch-18</a></strong><br/>
+<sub>Cloud, DevSecOps, MLOps notes, assignments and code samples.</sub>
+</td> | <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/docker-best-practice"><img src="https://skillicons.dev/icons?i=docker,linux,bash&perline=5" height="62" alt="docker-best-practice technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/docker-best-practice">docker-best-practice</a></strong><br/>
+<sub>Docker learning, container workflows and best practices.</sub>
+</td> | <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/NextOps-dashboard"><img src="https://skillicons.dev/icons?i=react,ts,vite,docker,nginx&perline=5" height="62" alt="NextOps-dashboard technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/NextOps-dashboard">NextOps-dashboard</a></strong><br/>
+<sub>Industrial thermal power plant monitoring dashboard.</sub>
+</td> |
+| <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/nextops-ingestion-service"><img src="https://skillicons.dev/icons?i=python,fastapi,docker,postgres&perline=5" height="62" alt="nextops-ingestion-service technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/nextops-ingestion-service">nextops-ingestion-service</a></strong><br/>
+<sub>FastAPI telemetry ingestion service for NextOps.</sub>
+</td> | <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/Nextops-query-service"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker&perline=5" height="62" alt="Nextops-query-service technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/Nextops-query-service">Nextops-query-service</a></strong><br/>
+<sub>Backend API for querying NextOps telemetry data.</sub>
+</td> | <td align="center" valign="top" width="33%">
+<a href="https://github.com/ANIL8602/NextOps.Live.Project-Database"><img src="https://skillicons.dev/icons?i=postgres,azure,sql,linux&perline=5" height="62" alt="NextOps.Live.Project-Database technology icons"/></a><br/>
+<strong><a href="https://github.com/ANIL8602/NextOps.Live.Project-Database">NextOps.Live.Project-Database</a></strong><br/>
+<sub>PostgreSQL schema and database setup for NextOps.</sub>
+</td> |
 <!-- REPOSITORIES:END -->
