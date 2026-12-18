@@ -200,3 +200,13 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0c4a6e,100:020617&height=100&section=footer" width="100%"/>
 
 </div>
+
+---
+
+## 📚 All My Public Repositories
+
+> This section is automatically refreshed by GitHub Actions. It includes all public repositories owned by this account.
+
+<!-- REPOSITORIES:START -->
+_Repository list will be refreshed automatically on the next workflow run._
+<!-- REPOSITORIES:END -->
