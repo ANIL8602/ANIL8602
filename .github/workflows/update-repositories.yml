@@ -76,12 +76,12 @@ jobs:
                 `      <strong><a href="${repo.html_url}">${escapeHtml(repo.name)}</a></strong><br/>`,
                 `      <sub>${escapeHtml(description)}</sub>`,
                 "    </td>"
-              ].join("\\n");
+              ].join("\n");
             });
 
             const rows = [];
             for (let i = 0; i < cells.length; i += 3) {
-              rows.push("  <tr>\\n" + cells.slice(i, i + 3).join("\\n") + "\\n  </tr>");
+              rows.push("  <tr>\\n" + cells.slice(i, i + 3).join("\n") + "\\n  </tr>");
             }
 
             const section = [
@@ -92,7 +92,7 @@ jobs:
               ...rows,
               "</table>",
               end
-            ].join("\\n");
+            ].join("\n");
 
             const fs = require("fs");
             const path = "README.md";
