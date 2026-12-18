@@ -1,42 +1,202 @@
-<div align="center">
-  <!-- Hero Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:0f172a,70:0369a1,100:06b6d4&height=210&section=header&text=Anil%20Kumar%20Kushwaha&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DevOps%20Engineer%20%E2%80%A2%20Azure%20Cloud%20%E2%80%A2%20Terraform%20IaC%20%E2%80%A2%20CI%2FCD&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hero Banner" />
+ <div align="center">
 
-  <!-- Animated Typing Tagline -->
-  <a href="https://github.com/ANIL8602">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Hey%2C+I'm+Anil+%E2%80%94+DevOps+Engineer+(Azure+%E2%80%A2+Terraform+%E2%80%A2+CI%2FCD);Automating+Cloud+Infra%2C+YAML+Pipelines+%26+DevSecOps+Gates;Building+NextOps.Live+%26+Axion+System+on+Microsoft+Azure+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0c4a6e,100:06b6d4&height=220&section=header&text=ANIL%20KUMAR%20KUSHWAHA&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=DEVOPS%20ENGINEER%20%7C%20AZURE%20CLOUD%20%7C%20AUTOMATION&descAlignY=58&descSize=16" width="100%"/>
 
-  <!-- Socials & Profile Views -->
-  <p>
-    <a href="https://www.linkedin.com/in/anil2003" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:anilkushwaha8602@gmail.com">
-      <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-    </a>
-    <a href="https://github.com/ANIL8602" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=ANIL8602&label=Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
-  </p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Anil+Kumar+Kushwaha+%F0%9F%91%8B;DevOps+Engineer+%7C+Azure+Cloud+%7C+Terraform;Building+CI%2FCD+Pipelines+%26+Cloud+Infrastructure;Automating+Infrastructure+with+IaC+%26+DevSecOps;Learning+Docker+%7C+Kubernetes+%7C+Monitoring" alt="Typing SVG"/>
+
+<p>
+<a href="https://www.linkedin.com/in/anil2003"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:anilkushwaha8602@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://anil8602.github.io/anil-devops-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://github.com/ANIL8602"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=ANIL8602&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" />
+
 </div>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
+
+Hello! I'm **Anil Kumar Kushwaha**, a DevOps Engineer focused on Cloud Infrastructure, Automation, and CI/CD Engineering.
+
+I enjoy building automated infrastructure, creating deployment pipelines, containerizing applications, and exploring modern DevOps practices.
+
+- ☁️ Working with Microsoft Azure Cloud.
+- ⚙️ Automating infrastructure using Terraform (IaC).
+- 🔄 Building CI/CD pipelines using Azure DevOps and GitHub Actions.
+- 🐳 Practicing Docker and containerization.
+- 🛡️ Exploring DevSecOps and Infrastructure Security.
+- 📊 Learning monitoring with Prometheus and Grafana.
+- 🎯 Open to DevOps Engineer opportunities.
 
 ```yaml
-engineer:
-  name: "Anil Kumar Kushwaha"
-  role: "DevOps Engineer Intern @ DevOps Insiders (Jun 2026 – Dec 2026)"
-  education: "B.E. in Computer Science — Jiwaji University, Gwalior (2026)"
-  location: "New Delhi / Noida, India (Open to Bangalore, Indore, Mumbai)"
-  availability: "Immediate Joiner"
+name: Anil Kumar Kushwaha
+role: DevOps Engineer
+education: B.E. Computer Science
+university: Jiwaji University, Gwalior
+company: DevOps Insiders
+availability: Immediate Joiner
 
-focus_areas:
-  cloud: ["Azure VMs", "VNet / NSG", "Private Endpoint & DNS", "Key Vault", "App Service", "PostgreSQL"]
-  iac: ["Terraform Modules", "for_each", "Remote State (Azure Storage)", "Dev / Preprod / Prod"]
-  ci_cd: ["Azure DevOps Multi-Stage YAML", "Self-Hosted Agents", "Git / GitHub Actions"]
-  security_finops: ["TFLint", "tfsec", "Trivy", "Checkov", "Infracost"]
-  currently_deepening: ["Docker", "Kubernetes (AKS)", "Prometheus & Grafana"]
+interests:
+  - Cloud Infrastructure
+  - Infrastructure as Code
+  - CI/CD Automation
+  - Containerization
+  - DevSecOps
+  - Cloud Monitoring
+```
+
+## 🛠️ Technical Skills
+
+### ☁️ Cloud & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure,linux,windows"/>
+</p>
+
+**Microsoft Azure:** Virtual Machines, VNet, NSG, Storage Accounts, Key Vault, App Service, Azure Database for PostgreSQL.
+
+### ⚙️ Infrastructure as Code
+
+<p>
+<img src="https://skillicons.dev/icons?i=terraform"/>
+<img src="https://img.shields.io/badge/TFLint-623CE4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Checkov-6C63FF?style=for-the-badge"/>
+</p>
+
+- Terraform Modules
+- Variables, Outputs and Locals
+- for_each and Dynamic Blocks
+- Remote State Management
+- Environment-based Infrastructure
+- Infrastructure Validation
+
+### 🔄 CI/CD & Version Control
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure,github,git,jenkins"/>
+</p>
+
+- Azure DevOps Pipelines
+- YAML Multi-Stage Pipelines
+- GitHub Actions
+- Self-Hosted Agents
+- Git Branching and Pull Requests
+- Build and Deployment Automation
+
+### 🐳 Containers & Orchestration
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes"/>
+</p>
+
+- Docker Images and Containers
+- Dockerfile and Docker Compose
+- Container Networking
+- Kubernetes Fundamentals
+- Azure Kubernetes Service (AKS)
+
+### 🛡️ DevSecOps & Monitoring
+
+<p>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana"/>
+</p>
+
+- Trivy
+- tfsec
+- TFLint
+- Checkov
+- Infracost
+- Prometheus
+- Grafana
+
+### 💻 Programming & Scripting
+
+<p>
+<img src="https://skillicons.dev/icons?i=bash,python,sql,powershell"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. NextOps – Industrial Thermal Power Plant Monitoring
+
+**Technologies:** Azure | Terraform | Docker | PostgreSQL | CI/CD | Linux
+
+An industrial telemetry and condition monitoring platform designed to monitor thermal power plant operations.
+
+- Built and deployed frontend and backend components.
+- Worked with Azure infrastructure and cloud services.
+- Configured PostgreSQL database integration.
+- Worked on application deployment and automation.
+- Practiced CI/CD and cloud deployment workflows.
+
+🔗 **Project:** [NextOps Dashboard](https://github.com/ANIL8602/NextOps-dashboard)
+
+### 2. Azure Infrastructure Automation
+
+**Technologies:** Azure | Terraform | Azure DevOps | YAML
+
+- Automated Azure resource provisioning using Terraform.
+- Implemented reusable infrastructure configurations.
+- Practiced remote state management using Azure Storage.
+- Created CI/CD workflows using Azure DevOps YAML.
+- Worked with environment-based infrastructure deployments.
+
+🔗 **GitHub Repositories:** [Explore My Projects](https://github.com/ANIL8602?tab=repositories)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ANIL8602&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANIL8602&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=ANIL8602&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ANIL8602/ANIL8602/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🎯 Currently Learning
+
+- Advanced Terraform and Infrastructure Automation
+- Docker and Kubernetes
+- Azure DevOps Advanced CI/CD
+- DevSecOps Best Practices
+- Prometheus and Grafana Monitoring
+- Cloud Infrastructure Security
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning new technologies, collaborating on DevOps projects, and connecting with professionals in the Cloud and DevOps community.
+
+<div align="center">
+
+**"Automate Everything. Build Reliably. Deploy Confidently."** 🚀
+
+<a href="https://www.linkedin.com/in/anil2003">LinkedIn</a> •
+<a href="https://github.com/ANIL8602">GitHub</a> •
+<a href="https://anil8602.github.io/anil-devops-portfolio/">Portfolio</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0c4a6e,100:020617&height=100&section=footer" width="100%"/>
+
+</div>
