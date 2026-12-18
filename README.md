@@ -1,16 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:0c4a6e,65:0891b2,100:22d3ee&height=280&section=header&text=ANIL%20KUMAR%20KUSHWAHA&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=DEVOPS%20ENGINEER%20%7C%20AZURE%20CLOUD%20%7C%20AUTOMATION&descAlignY=57&descSize=18&animation=fadeIn" width="100%" alt="Anil Kumar Kushwaha - DevOps Engineer"/>
+<img src="https://raw.githubusercontent.com/ANIL8602/ANIL8602/main/assets/devops-animated-hero.svg" width="100%" alt="Animated DevOps control room — Anil Kumar Kushwaha"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=750&color=38BDF8&center=true&vCenter=true&width=850&height=65&lines=Building+Reliable+Cloud+Infrastructure;Automating+Deployments+with+CI%2FCD;Infrastructure+as+Code+with+Terraform;Learning+Docker%2C+Kubernetes+%26+DevSecOps;Turning+Ideas+into+Practical+DevOps+Projects" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2400&pause=650&color=38BDF8&center=true&vCenter=true&width=900&height=55&lines=Azure+Cloud+%7C+Azure+DevOps+%7C+Terraform;Building+CI%2FCD+Pipelines+%26+Automating+Deployments;Docker+%7C+Kubernetes+%7C+Linux+%7C+DevSecOps;Learning+by+Building+Real+World+Projects" alt="Animated DevOps role and skills"/>
 </a>
 
 <p>
   <a href="https://www.linkedin.com/in/anil2003"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:anilkushwaha8602@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://anil8602.github.io/anil-devops-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/ANIL8602?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+  <a href="https://github.com/ANIL8602?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects"/></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Azure_DevOps-CI%2FCD-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+  <img src="https://img.shields.io/badge/Terraform-IaC-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-Cloud-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure"/>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=ANIL8602&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" alt="Profile views"/>
@@ -58,7 +65,7 @@ I believe DevOps is not just about tools; it's about creating repeatable process
 - 💼 **Experience:** DevOps Engineer Intern at DevOps Insiders.
 - ☁️ **Cloud:** Microsoft Azure, with exposure to AWS and GCP learning.
 - 🧱 **IaC:** Terraform, remote state, modules, variables, and reusable configurations.
-- 🔧 **Automation:** Azure DevOps YAML pipelines and GitHub Actions.
+- 🔧 **Automation:** Azure DevOps YAML pipelines, Azure Repos, Azure Pipelines, and GitHub Actions.
 - 🐳 **Containers:** Docker fundamentals and Kubernetes learning.
 - 📈 **Monitoring & Security:** Prometheus, Grafana, Trivy, tfsec, and TFLint.
 - 🎯 **Career Goal:** Open to DevOps Engineer opportunities and hands-on cloud automation work.
@@ -67,7 +74,7 @@ I believe DevOps is not just about tools; it's about creating repeatable process
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=azure,terraform,git,github,linux,docker,kubernetes,jenkins,python,bash,powershell,postgres,prometheus,grafana&perline=7" alt="Core technology stack"/>
+<img src="https://skillicons.dev/icons?i=azure,terraform,git,github,linux,docker,kubernetes,jenkins,python,bash,powershell,postgres,prometheus,grafana&perline=7" alt="Core technology stack"/>\n<br/>\n<img src="https://img.shields.io/badge/Azure_DevOps-Pipelines%20%7C%20Boards%20%7C%20Repos-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
 
 </div>
 
