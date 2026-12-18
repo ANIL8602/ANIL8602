@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Anil Kumar Kushwaha — DevOps Engineer</title>
+<desc id="desc">An animated DevOps control room with a cartoon engineer, cloud infrastructure, CI/CD pipeline, containers and Azure DevOps.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#102d4a"/><stop offset="1" stop-color="#075985"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+<g opacity=".18" stroke="#7dd3fc"><path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M100 0V520M220 0V520M340 0V520M460 0V520M580 0V520M700 0V520M820 0V520M940 0V520M1060 0V520"/></g>
+<g fill="#bae6fd" opacity=".7"><circle cx="95" cy="65" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="1080" cy="90" r="4"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="980" cy="420" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle></g>
+<text x="58" y="76" fill="#67e8f9" font-family="monospace" font-size="17" letter-spacing="4">CLOUD • AUTOMATION • DELIVERY</text>
+<text x="58" y="139" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="800">ANIL KUMAR KUSHWAHA</text>
+<text x="60" y="181" fill="#bae6fd" font-family="Arial,sans-serif" font-size="23" font-weight="700">DEVOPS ENGINEER  |  AZURE CLOUD  |  AZURE DEVOPS</text>
+<g transform="translate(70 235)">
+ <rect width="285" height="150" rx="16" fill="#0b1c30" stroke="#38bdf8" stroke-width="2"/>
+ <rect x="14" y="14" width="257" height="122" rx="9" fill="#020617"/>
+ <circle cx="31" cy="31" r="5" fill="#fb7185"/><circle cx="48" cy="31" r="5" fill="#fbbf24"/><circle cx="65" cy="31" r="5" fill="#4ade80"/>
+ <g font-family="monospace" font-size="15" fill="#86efac">
+  <text x="29" y="63">$ terraform plan</text><text x="29" y="87">Plan: 4 to add</text><text x="29" y="111">Pipeline: <tspan fill="#67e8f9">SUCCESS</tspan></text>
+ </g>
+ <rect x="190" y="117" width="8" height="3" fill="#67e8f9"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+</g>
+<!-- Cartoon engineer -->
+<g transform="translate(445 230)">
+ <ellipse cx="120" cy="190" rx="105" ry="17" fill="#020617" opacity=".45"/>
+ <path d="M57 160 Q60 104 120 104 Q180 104 183 160 L190 190 L50 190Z" fill="#0f766e" stroke="#5eead4" stroke-width="3"/>
+ <path d="M83 113 Q120 145 157 113 L165 178 L75 178Z" fill="#164e63"/>
+ <rect x="103" y="85" width="34" height="35" rx="12" fill="#b77955"/>
+ <ellipse cx="120" cy="57" rx="51" ry="56" fill="#c98d68"/>
+ <path d="M69 53 Q62 4 120 1 Q178 4 171 54 Q157 28 139 25 Q105 46 69 37Z" fill="#172554"/>
+ <path d="M70 44 Q120 13 170 44" fill="none" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/>
+ <circle cx="102" cy="60" r="4" fill="#172554"/><circle cx="139" cy="60" r="4" fill="#172554"/>
+ <path d="M108 82 Q120 91 133 82" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round"/>
+ <path d="M55 142 Q18 145 7 112" fill="none" stroke="#c98d68" stroke-width="17" stroke-linecap="round"><animate attributeName="d" values="M55 142 Q18 145 7 112;M55 142 Q20 120 14 91;M55 142 Q18 145 7 112" dur="2s" repeatCount="indefinite"/></path>
+ <path d="M183 142 Q217 140 230 110" fill="none" stroke="#c98d68" stroke-width="17" stroke-linecap="round"/>
+ <rect x="83" y="170" width="74" height="12" rx="6" fill="#0ea5e9"/>
+</g>
+<!-- CI/CD pipeline -->
+<g transform="translate(770 240)" font-family="Arial,sans-serif" text-anchor="middle">
+ <g fill="#0b1c30" stroke="#38bdf8" stroke-width="2">
+  <rect x="0" y="0" width="112" height="76" rx="13"/><rect x="145" y="0" width="112" height="76" rx="13"/><rect x="290" y="0" width="112" height="76" rx="13"/>
+ </g>
+ <g fill="#e0f2fe" font-size="16" font-weight="700"><text x="56" y="45">CODE</text><text x="201" y="45">BUILD</text><text x="346" y="45">DEPLOY</text></g>
+ <g stroke="#67e8f9" stroke-width="3" fill="none"><path d="M112 38H145M257 38H290"/></g>
+ <g fill="#fbbf24" filter="url(#glow)"><circle r="6" cy="38"><animate attributeName="cx" values="112;145;112" dur="2s" repeatCount="indefinite"/></circle><circle r="6" cy="38"><animate attributeName="cx" values="257;290;257" dur="2s" begin="1s" repeatCount="indefinite"/></circle></g>
+ <g fill="#bae6fd" font-size="14"><text x="56" y="112">GitHub</text><text x="201" y="112">Azure DevOps</text><text x="346" y="112">Azure Cloud</text></g>
+</g>
+<g transform="translate(780 405)" font-family="monospace" font-size="16" fill="#a5f3fc">
+ <text x="0" y="0">Docker</text><text x="105" y="0">Terraform</text><text x="245" y="0">Kubernetes</text><text x="390" y="0">Linux</text>
+</g>
+<text x="600" y="488" text-anchor="middle" fill="#e0f2fe" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">BUILD • AUTOMATE • MONITOR • IMPROVE</text>
+</svg>
