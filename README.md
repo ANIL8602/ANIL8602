@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/anil2003"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:anilkushwaha8602@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://anil8602.github.io/anil-devops-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/ANIL8602?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects"/></a>
+  <a href="https://github.com/ANIL8602?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects"/></a>
 </p>
 
 <p>
@@ -74,7 +74,7 @@ I believe DevOps is not just about tools; it's about creating repeatable process
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=azure,terraform,git,github,linux,docker,kubernetes,jenkins,python,bash,powershell,postgres,prometheus,grafana&perline=7" alt="Core technology stack"/>\n<br/>\n<img src="https://img.shields.io/badge/Azure_DevOps-Pipelines%20%7C%20Boards%20%7C%20Repos-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+<img src="https://skillicons.dev/icons?i=azure,terraform,git,linux,docker,kubernetes,jenkins,python,bash,powershell,postgres,prometheus,grafana&perline=7" alt="Core technology stack"/>\n<br/>\n<img src="https://img.shields.io/badge/Azure_DevOps-Pipelines%20%7C%20Boards%20%7C%20Repos-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
 
 </div>
 
@@ -290,7 +290,7 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
       <sub>Personal portfolio showcasing cloud and DevOps work.</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ANIL8602/ANIL8602"><img src="https://skillicons.dev/icons?i=github,azure,terraform,linux&amp;perline=5" height="62" alt="ANIL8602 technology icons"/></a><br/>
+      <a href="https://github.com/ANIL8602/ANIL8602"><img src="https://skillicons.dev/icons?i=azure,terraform,linux&amp;perline=5" height="62" alt="ANIL8602 technology icons"/></a><br/>
       <strong><a href="https://github.com/ANIL8602/ANIL8602">ANIL8602</a></strong><br/>
       <sub>DevOps profile, cloud automation and CI/CD projects.</sub>
     </td>
