@@ -1,4 +1,4 @@
-name: Update Profile Repository List
+name: Update Profile Repository Gallery
 
 on:
   schedule:
@@ -20,69 +20,109 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v4
 
-      - name: Update public repositories section
+      - name: Build technology-based repository gallery
         uses: actions/github-script@v7
         with:
           script: |
             const owner = context.repo.owner;
             const start = "<!-- REPOSITORIES:START -->";
             const end = "<!-- REPOSITORIES:END -->";
-            const response = await github.paginate(github.rest.repos.listForUser, {
+
+            const iconMap = {
+              "anil8602": "github,azure,terraform,linux",
+              "anil-devops-portfolio": "html,css,js,react,azure",
+              "axion-system-2026": "azure,terraform,linux",
+              "azure-aws-gcp-devsecops-mlops-batch-18": "azure,aws,gcp,docker,kubernetes",
+              "docker-best-practice": "docker,linux,bash",
+              "nextops-dashboard": "react,ts,vite,docker,nginx",
+              "nextops-ingestion-service": "python,docker,postgres",
+              "nextops-query-service": "python,docker,postgres",
+              "nextops.live.project-database": "postgres,azure,sql,linux"
+            };
+
+            const descriptions = {
+              "anil8602": "DevOps profile, cloud automation and CI/CD projects.",
+              "anil-devops-portfolio": "Personal portfolio showcasing cloud and DevOps work.",
+              "axion-system-2026": "Azure infrastructure and Terraform-based system.",
+              "azure-aws-gcp-devsecops-mlops-batch-18": "Cloud, DevSecOps, MLOps notes, assignments and code samples.",
+              "docker-best-practice": "Docker learning, container workflows and best practices.",
+              "nextops-dashboard": "Industrial thermal power plant monitoring dashboard.",
+              "nextops-ingestion-service": "FastAPI telemetry ingestion service for NextOps.",
+              "nextops-query-service": "Backend API for querying NextOps telemetry data.",
+              "nextops.live.project-database": "PostgreSQL schema and database setup for NextOps."
+            };
+
+            const escapeHtml = value => String(value || "")
+              .replace(/&/g, "&amp;")
+              .replace(/</g, "&lt;")
+              .replace(/>/g, "&gt;")
+              .replace(/"/g, "&quot;");
+
+            const repositories = (await github.paginate(github.rest.repos.listForUser, {
               username: owner,
               type: "owner",
               per_page: 100,
-              sort: "updated",
-              direction: "desc"
+              sort: "full_name",
+              direction: "asc"
+            })).filter(repo => !repo.private);
+
+            const cells = repositories.map(repo => {
+              const key = repo.name.toLowerCase();
+              const icons = iconMap[key] || "github";
+              const description = descriptions[key] || repo.description || "Open the repository to explore its files and projects.";
+              return [
+                '    <td align="center" valign="top" width="33%">',
+                `      <a href="${repo.html_url}"><img src="https://skillicons.dev/icons?i=${icons}&amp;perline=5" height="62" alt="${escapeHtml(repo.name)} technology icons"/></a><br/>`,
+                `      <strong><a href="${repo.html_url}">${escapeHtml(repo.name)}</a></strong><br/>`,
+                `      <sub>${escapeHtml(description)}</sub>`,
+                "    </td>"
+              ].join("\\n");
             });
 
-            const repositories = response
-              .filter(repo => !repo.private)
-              .sort((a, b) => a.name.localeCompare(b.name));
-
-            const lines = repositories.map(repo => {
-              const description = (repo.description || "No description provided.")
-                .replace(/\|/g, "\\|")
-                .replace(/\r?\n/g, " ");
-              const forkLabel = repo.fork ? " · fork" : "";
-              return `- [${repo.name}](${repo.html_url}) — ${description}${forkLabel}`;
-            });
+            const rows = [];
+            for (let i = 0; i < cells.length; i += 3) {
+              rows.push("  <tr>\\n" + cells.slice(i, i + 3).join("\\n") + "\\n  </tr>");
+            }
 
             const section = [
               start,
-              `_Total public repositories: **${repositories.length}**_`,
+              `<p align="center"><strong>All ${repositories.length} public repositories</strong> · Technology-based project gallery</p>`,
               "",
-              ...lines,
+              "<table>",
+              ...rows,
+              "</table>",
               end
-            ].join("\n");
+            ].join("\\n");
 
             const fs = require("fs");
             const path = "README.md";
             const readme = fs.readFileSync(path, "utf8");
 
             if (!readme.includes(start) || !readme.includes(end)) {
-              core.setFailed("Repository list markers were not found in README.md.");
+              core.setFailed("Repository gallery markers were not found in README.md.");
               return;
             }
 
             const updated = readme.replace(
-              new RegExp(start + "[\\s\\S]*?" + end),
+              new RegExp(start + "[\\\\s\\\\S]*?" + end),
               section
             );
 
             if (updated === readme) {
-              core.info("Repository list is already up to date.");
+              core.info("Repository gallery is already up to date.");
               return;
             }
 
             fs.writeFileSync(path, updated);
-      - name: Commit updated repository list
+
+      - name: Commit updated repository gallery
         run: |
           if git diff --quiet; then
-            echo "No repository list changes."
+            echo "No repository gallery changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git commit -m "chore: refresh public repository list"
+          git commit -m "chore: refresh technology-based repository gallery"
           git push
