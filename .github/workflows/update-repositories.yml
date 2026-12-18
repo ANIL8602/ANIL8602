@@ -1,0 +1,88 @@
+name: Update Profile Repository List
+
+on:
+  schedule:
+    - cron: "37 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update-repositories.yml"
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  update-repositories:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Update public repositories section
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const start = "<!-- REPOSITORIES:START -->";
+            const end = "<!-- REPOSITORIES:END -->";
+            const response = await github.paginate(github.rest.repos.listForUser, {
+              username: owner,
+              type: "owner",
+              per_page: 100,
+              sort: "updated",
+              direction: "desc"
+            });
+
+            const repositories = response
+              .filter(repo => !repo.private)
+              .sort((a, b) => a.name.localeCompare(b.name));
+
+            const lines = repositories.map(repo => {
+              const description = (repo.description || "No description provided.")
+                .replace(/\|/g, "\\|")
+                .replace(/\r?\n/g, " ");
+              const forkLabel = repo.fork ? " · fork" : "";
+              return `- [${repo.name}](${repo.html_url}) — ${description}${forkLabel}`;
+            });
+
+            const section = [
+              start,
+              `_Total public repositories: **${repositories.length}**_`,
+              "",
+              ...lines,
+              end
+            ].join("\n");
+
+            const fs = require("fs");
+            const path = "README.md";
+            const readme = fs.readFileSync(path, "utf8");
+
+            if (!readme.includes(start) || !readme.includes(end)) {
+              core.setFailed("Repository list markers were not found in README.md.");
+              return;
+            }
+
+            const updated = readme.replace(
+              new RegExp(start + "[\\s\\S]*?" + end),
+              section
+            );
+
+            if (updated === readme) {
+              core.info("Repository list is already up to date.");
+              return;
+            }
+
+            fs.writeFileSync(path, updated);
+      - name: Commit updated repository list
+        run: |
+          if git diff --quiet; then
+            echo "No repository list changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh public repository list"
+          git push
