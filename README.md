@@ -213,14 +213,14 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ANIL8602/ANIL8602"><img src="https://skillicons.dev/icons?i=github,azure,terraform,linux&amp;perline=5" height="62" alt="ANIL8602 technology icons"/></a><br/>
-      <strong><a href="https://github.com/ANIL8602/ANIL8602">ANIL8602</a></strong><br/>
-      <sub>DevOps profile, cloud automation and CI/CD projects.</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
       <a href="https://github.com/ANIL8602/anil-devops-portfolio"><img src="https://skillicons.dev/icons?i=html,css,js,react,azure&amp;perline=5" height="62" alt="anil-devops-portfolio technology icons"/></a><br/>
       <strong><a href="https://github.com/ANIL8602/anil-devops-portfolio">anil-devops-portfolio</a></strong><br/>
       <sub>Personal portfolio showcasing cloud and DevOps work.</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/ANIL8602/ANIL8602"><img src="https://skillicons.dev/icons?i=github,azure,terraform,linux&amp;perline=5" height="62" alt="ANIL8602 technology icons"/></a><br/>
+      <strong><a href="https://github.com/ANIL8602/ANIL8602">ANIL8602</a></strong><br/>
+      <sub>DevOps profile, cloud automation and CI/CD projects.</sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ANIL8602/axion-system-2026"><img src="https://skillicons.dev/icons?i=azure,terraform,linux&amp;perline=5" height="62" alt="axion-system-2026 technology icons"/></a><br/>
@@ -247,12 +247,12 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ANIL8602/nextops-ingestion-service"><img src="https://skillicons.dev/icons?i=python,fastapi,docker,postgres&amp;perline=5" height="62" alt="nextops-ingestion-service technology icons"/></a><br/>
+      <a href="https://github.com/ANIL8602/nextops-ingestion-service"><img src="https://skillicons.dev/icons?i=python,docker,postgres&amp;perline=5" height="62" alt="nextops-ingestion-service technology icons"/></a><br/>
       <strong><a href="https://github.com/ANIL8602/nextops-ingestion-service">nextops-ingestion-service</a></strong><br/>
       <sub>FastAPI telemetry ingestion service for NextOps.</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ANIL8602/Nextops-query-service"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker&amp;perline=5" height="62" alt="Nextops-query-service technology icons"/></a><br/>
+      <a href="https://github.com/ANIL8602/Nextops-query-service"><img src="https://skillicons.dev/icons?i=python,docker,postgres&amp;perline=5" height="62" alt="Nextops-query-service technology icons"/></a><br/>
       <strong><a href="https://github.com/ANIL8602/Nextops-query-service">Nextops-query-service</a></strong><br/>
       <sub>Backend API for querying NextOps telemetry data.</sub>
     </td>
