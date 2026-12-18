@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ANIL8602/ANIL8602/main/assets/devops-animated-hero.svg" width="100%" alt="Animated DevOps control room — Anil Kumar Kushwaha"/>
+<img src="https://raw.githubusercontent.com/ANIL8602/ANIL8602/main/assets/github-cinematic-hero.svg" width="100%" alt="Animated DevOps control room — Anil Kumar Kushwaha"/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2400&pause=650&color=38BDF8&center=true&vCenter=true&width=900&height=55&lines=Azure+Cloud+%7C+Azure+DevOps+%7C+Terraform;Building+CI%2FCD+Pipelines+%26+Automating+Deployments;Docker+%7C+Kubernetes+%7C+Linux+%7C+DevSecOps;Learning+by+Building+Real+World+Projects" alt="Animated DevOps role and skills"/>
