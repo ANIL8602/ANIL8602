@@ -208,5 +208,15 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
 > This section is automatically refreshed by GitHub Actions. It includes all public repositories owned by this account.
 
 <!-- REPOSITORIES:START -->
-_Repository list will be refreshed automatically on the next workflow run._
+_Total public repositories: **9**_
+
+- [ANIL8602](https://github.com/ANIL8602/ANIL8602)
+- [anil-devops-portfolio](https://github.com/ANIL8602/anil-devops-portfolio)
+- [axion-system-2026](https://github.com/ANIL8602/axion-system-2026)
+- [azure-aws-gcp-devsecops-mlops-batch-18](https://github.com/ANIL8602/azure-aws-gcp-devsecops-mlops-batch-18)
+- [docker-best-practice](https://github.com/ANIL8602/docker-best-practice)
+- [NextOps-dashboard](https://github.com/ANIL8602/NextOps-dashboard)
+- [nextops-ingestion-service](https://github.com/ANIL8602/nextops-ingestion-service)
+- [Nextops-query-service](https://github.com/ANIL8602/Nextops-query-service)
+- [NextOps.Live.Project-Database](https://github.com/ANIL8602/NextOps.Live.Project-Database)
 <!-- REPOSITORIES:END -->
