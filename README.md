@@ -1,52 +1,117 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0c4a6e,100:06b6d4&height=220&section=header&text=ANIL%20KUMAR%20KUSHWAHA&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=DEVOPS%20ENGINEER%20%7C%20AZURE%20CLOUD%20%7C%20AUTOMATION&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:0c4a6e,65:0891b2,100:22d3ee&height=280&section=header&text=ANIL%20KUMAR%20KUSHWAHA&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=DEVOPS%20ENGINEER%20%7C%20AZURE%20CLOUD%20%7C%20AUTOMATION&descAlignY=57&descSize=18&animation=fadeIn" width="100%" alt="Anil Kumar Kushwaha - DevOps Engineer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Anil+Kumar+Kushwaha+%F0%9F%91%8B;DevOps+Engineer+%7C+Azure+Cloud+%7C+Terraform;Building+CI%2FCD+Pipelines+%26+Cloud+Infrastructure;Automating+Infrastructure+with+IaC+%26+DevSecOps;Learning+Docker+%7C+Kubernetes+%7C+Monitoring" alt="Typing SVG"/>
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=750&color=38BDF8&center=true&vCenter=true&width=850&height=65&lines=Building+Reliable+Cloud+Infrastructure;Automating+Deployments+with+CI%2FCD;Infrastructure+as+Code+with+Terraform;Learning+Docker%2C+Kubernetes+%26+DevSecOps;Turning+Ideas+into+Practical+DevOps+Projects" alt="Typing animation"/>
+</a>
 
 <p>
-<a href="https://www.linkedin.com/in/anil2003"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:anilkushwaha8602@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://anil8602.github.io/anil-devops-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://github.com/ANIL8602"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/anil2003"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:anilkushwaha8602@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://anil8602.github.io/anil-devops-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/ANIL8602?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=ANIL8602&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=ANIL8602&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 Hello, I'm Anil!
 
-Hello! I'm **Anil Kumar Kushwaha**, a DevOps Engineer focused on Cloud Infrastructure, Automation, and CI/CD Engineering.
+I'm **Anil Kumar Kushwaha**, an aspiring **DevOps Engineer** passionate about building, automating, and improving modern cloud infrastructure. I enjoy working on practical projects where I can bring together cloud platforms, Infrastructure as Code, CI/CD pipelines, containers, and Linux.
 
-I enjoy building automated infrastructure, creating deployment pipelines, containerizing applications, and exploring modern DevOps practices.
+My current focus is on **Microsoft Azure, Terraform, Azure DevOps, Git, GitHub Actions, and Docker**. I like understanding how things work behind the scenes—from provisioning cloud resources and managing infrastructure state to building deployment pipelines and troubleshooting real-world issues.
 
-- ☁️ Working with Microsoft Azure Cloud.
-- ⚙️ Automating infrastructure using Terraform (IaC).
-- 🔄 Building CI/CD pipelines using Azure DevOps and GitHub Actions.
-- 🐳 Practicing Docker and containerization.
-- 🛡️ Exploring DevSecOps and Infrastructure Security.
-- 📊 Learning monitoring with Prometheus and Grafana.
-- 🎯 Open to DevOps Engineer opportunities.
+I believe DevOps is not just about tools; it's about creating repeatable processes, improving collaboration, reducing manual effort, and delivering applications reliably.
 
-```yaml
-name: Anil Kumar Kushwaha
-role: DevOps Engineer
-education: B.E. Computer Science
-university: Jiwaji University, Gwalior
-company: DevOps Insiders
-availability: Immediate Joiner
+## 🚀 What I Work On
 
-interests:
-  - Cloud Infrastructure
-  - Infrastructure as Code
-  - CI/CD Automation
-  - Containerization
-  - DevSecOps
-  - Cloud Monitoring
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ Cloud & Infrastructure</h3>
+      Building and managing Azure resources such as Virtual Machines, Virtual Networks, Network Security Groups, Storage Accounts, Key Vault, and App Services.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Infrastructure as Code</h3>
+      Writing Terraform configurations, working with modules and variables, managing remote state, and practicing environment-based infrastructure deployments.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔄 CI/CD & Automation</h3>
+      Creating YAML pipelines, automating build and deployment steps, using Git branching and pull requests, and exploring GitHub Actions.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐳 Containers & Linux</h3>
+      Working with Docker images, containers, Dockerfiles, Linux commands, application deployment, and Kubernetes fundamentals.
+    </td>
+  </tr>
+</table>
+
+## 🧑‍💻 A Quick Introduction
+
+- 🎓 **Education:** B.E. in Computer Science, Jiwaji University, Gwalior.
+- 💼 **Experience:** DevOps Engineer Intern at DevOps Insiders.
+- ☁️ **Cloud:** Microsoft Azure, with exposure to AWS and GCP learning.
+- 🧱 **IaC:** Terraform, remote state, modules, variables, and reusable configurations.
+- 🔧 **Automation:** Azure DevOps YAML pipelines and GitHub Actions.
+- 🐳 **Containers:** Docker fundamentals and Kubernetes learning.
+- 📈 **Monitoring & Security:** Prometheus, Grafana, Trivy, tfsec, and TFLint.
+- 🎯 **Career Goal:** Open to DevOps Engineer opportunities and hands-on cloud automation work.
+
+## 🧰 My Core Technology Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=azure,terraform,git,github,linux,docker,kubernetes,jenkins,python,bash,powershell,postgres,prometheus,grafana&perline=7" alt="Core technology stack"/>
+
+</div>
+
+<div align="center">
+
+**Cloud Infrastructure** · **Infrastructure as Code** · **CI/CD Automation** · **Containers** · **DevSecOps**
+
+</div>
+
+## 🌟 Featured Work
+
+### ⚡ NextOps — Industrial Thermal Power Plant Monitoring
+
+A hands-on project focused on an industrial telemetry and condition-monitoring platform. It brings together a dashboard, backend services, PostgreSQL, and cloud deployment workflows.
+
+- Dashboard for presenting plant and telemetry information.
+- Backend services for telemetry ingestion and data queries.
+- PostgreSQL schema and database setup.
+- Azure infrastructure and application deployment practice.
+- CI/CD, Docker, Linux, and Nginx workflows.
+
+<p>
+  <a href="https://github.com/ANIL8602/NextOps-dashboard"><img src="https://img.shields.io/badge/Frontend-Dashboard-0ea5e9?style=for-the-badge&logo=react&logoColor=white"/></a>
+  <a href="https://github.com/ANIL8602/nextops-ingestion-service"><img src="https://img.shields.io/badge/Backend-Ingestion-16a34a?style=for-the-badge&logo=fastapi&logoColor=white"/></a>
+  <a href="https://github.com/ANIL8602/Nextops-query-service"><img src="https://img.shields.io/badge/Backend-Query-7c3aed?style=for-the-badge&logo=python&logoColor=white"/></a>
+  <a href="https://github.com/ANIL8602/NextOps.Live.Project-Database"><img src="https://img.shields.io/badge/Database-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/></a>
+</p>
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with DevOps and Cloud professionals, learning from real-world engineering practices, and contributing to practical automation projects. If you're working with Azure, Terraform, CI/CD, Docker, or cloud infrastructure, I'd be happy to connect.
+
+<div align="center">
+
+**"Automate the repeatable. Simplify the complex. Deliver with confidence."** 🚀
+
+<a href="https://www.linkedin.com/in/anil2003">LinkedIn</a> •
+<a href="https://github.com/ANIL8602">GitHub</a> •
+<a href="https://anil8602.github.io/anil-devops-portfolio/">Portfolio</a> •
+<a href="mailto:anilkushwaha8602@gmail.com">Email</a>
+
+</div>
+
+---
 
 ## 🛠️ Technical Skills
 
