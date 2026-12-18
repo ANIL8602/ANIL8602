@@ -81,7 +81,7 @@ jobs:
 
             const rows = [];
             for (let i = 0; i < cells.length; i += 3) {
-              rows.push("  <tr>\\n" + cells.slice(i, i + 3).join("\n") + "\\n  </tr>");
+              rows.push(["  <tr>", ...cells.slice(i, i + 3), "  </tr>"].join("\n"));
             }
 
             const section = [
@@ -97,16 +97,17 @@ jobs:
             const fs = require("fs");
             const path = "README.md";
             const readme = fs.readFileSync(path, "utf8");
+            const startIndex = readme.indexOf(start);
+            const endIndex = readme.indexOf(end);
 
-            if (!readme.includes(start) || !readme.includes(end)) {
+            if (startIndex === -1 || endIndex === -1 || endIndex < startIndex) {
               core.setFailed("Repository gallery markers were not found in README.md.");
               return;
             }
 
-            const updated = readme.replace(
-              new RegExp(start + "[\\\\s\\\\S]*?" + end),
-              section
-            );
+            const updated = readme.slice(0, startIndex)
+              + section
+              + readme.slice(endIndex + end.length);
 
             if (updated === readme) {
               core.info("Repository gallery is already up to date.");
