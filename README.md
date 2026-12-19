@@ -290,7 +290,7 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
       <sub>Personal portfolio showcasing cloud and DevOps work.</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/ANIL8602/ANIL8602"><img src="https://skillicons.dev/icons?i=azure,terraform,linux&amp;perline=5" height="62" alt="ANIL8602 technology icons"/></a><br/>
+      <a href="https://github.com/ANIL8602/ANIL8602"><img src="https://skillicons.dev/icons?i=github,azure,terraform,linux&amp;perline=5" height="62" alt="ANIL8602 technology icons"/></a><br/>
       <strong><a href="https://github.com/ANIL8602/ANIL8602">ANIL8602</a></strong><br/>
       <sub>DevOps profile, cloud automation and CI/CD projects.</sub>
     </td>
