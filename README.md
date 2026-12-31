@@ -280,7 +280,7 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
 > This section is automatically refreshed by GitHub Actions. It includes all public repositories owned by this account.
 
 <!-- REPOSITORIES:START -->
-<p align="center"><strong>All 9 public repositories</strong> · Technology-based project gallery</p>
+<p align="center"><strong>All 10 public repositories</strong> · Technology-based project gallery</p>
 
 <table>
   <tr>
@@ -312,12 +312,17 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
       <sub>Docker learning, container workflows and best practices.</sub>
     </td>
     <td align="center" valign="top" width="33%">
+      <a href="https://github.com/ANIL8602/NextOps-Azure-Multi-Environment-Infrastructure-Automation"><img src="https://skillicons.dev/icons?i=github&amp;perline=5" height="62" alt="NextOps-Azure-Multi-Environment-Infrastructure-Automation technology icons"/></a><br/>
+      <strong><a href="https://github.com/ANIL8602/NextOps-Azure-Multi-Environment-Infrastructure-Automation">NextOps-Azure-Multi-Environment-Infrastructure-Automation</a></strong><br/>
+      <sub>Open the repository to explore its files and projects.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
       <a href="https://github.com/ANIL8602/NextOps-dashboard"><img src="https://skillicons.dev/icons?i=react,ts,vite,docker,nginx&amp;perline=5" height="62" alt="NextOps-dashboard technology icons"/></a><br/>
       <strong><a href="https://github.com/ANIL8602/NextOps-dashboard">NextOps-dashboard</a></strong><br/>
       <sub>Industrial thermal power plant monitoring dashboard.</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ANIL8602/nextops-ingestion-service"><img src="https://skillicons.dev/icons?i=python,docker,postgres&amp;perline=5" height="62" alt="nextops-ingestion-service technology icons"/></a><br/>
       <strong><a href="https://github.com/ANIL8602/nextops-ingestion-service">nextops-ingestion-service</a></strong><br/>
@@ -328,6 +333,8 @@ I'm always interested in learning new technologies, collaborating on DevOps proj
       <strong><a href="https://github.com/ANIL8602/Nextops-query-service">Nextops-query-service</a></strong><br/>
       <sub>Backend API for querying NextOps telemetry data.</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/ANIL8602/NextOps.Live.Project-Database"><img src="https://skillicons.dev/icons?i=postgres,azure,sql,linux&amp;perline=5" height="62" alt="NextOps.Live.Project-Database technology icons"/></a><br/>
       <strong><a href="https://github.com/ANIL8602/NextOps.Live.Project-Database">NextOps.Live.Project-Database</a></strong><br/>
